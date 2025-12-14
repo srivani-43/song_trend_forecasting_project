@@ -1,0 +1,201 @@
+SONG TREND FORECASTING - ANALYSIS REPORT
+======================================================================
+Generated Date: 2025-12-03
+Time: 09:25:54 PM
+
+Total Songs: 100
+Weather: Clouds | Temp: 24.49°C
+Season: Winter
+Mood: Calm (Peaceful/Relaxed)
+
+Song Sample (Various Popularity Levels):
+1. Excuses - AP Dhillon [Popularity: 74 - High]
+2. Powerhouse (From "Coolie") (Tamil) - Anirudh Ravichander [Popularity: 73 - High]
+3. Lalkara - Diljit Dosanjh [Popularity: 70 - High]
+4. Illegal Weapon 2.0 (From "Street Dancer 3D") - Jasmine Sandlas [Popularity: 66 - High]
+5. Powerful Law of Attraction Subliminal - Kinder Records [Popularity: 34 - Low]
+6. Powerful - KxngDxrk [Popularity: 33 - Low]
+7. Powerful Play - Monolink [Popularity: 33 - Low]
+8. Nakhro - Intense [Popularity: 33 - Low]
+9. Psalm 91 (Powerful Worship Song for Protection & Peace) - Emma – The Good Word Club [Popularity: 0 - Low]
+10. 轟轟烈烈去愛 - 伊能靜 [Popularity: 0 - Low]
+
+======================================================================
+CORRELATION ANALYSIS
+======================================================================
+Song Attributes vs Weather Parameters
+
+
+ENERGY:
+  vs Temperature : +1.000 (Strong Positive)*
+                      (Statistically significant, p=0.0000)
+  vs Humidity    : -0.484 (Moderate Negative)*
+                      (Statistically significant, p=0.0000)
+
+TEMPO:
+  vs Temperature : -0.310 (Moderate Negative)*
+                      (Statistically significant, p=0.0017)
+  vs Humidity    : +0.358 (Moderate Positive)*
+                      (Statistically significant, p=0.0003)
+
+VALENCE:
+  vs Temperature : +0.486 (Moderate Positive)*
+                      (Statistically significant, p=0.0000)
+  vs Humidity    : -1.000 (Strong Negative)*
+                      (Statistically significant, p=0.0000)
+
+DANCEABILITY:
+  vs Temperature : +0.103 (Weak Positive)
+  vs Humidity    : -0.035 (Weak Negative)
+
+ACOUSTICNESS:
+  vs Temperature : -0.118 (Weak Negative)
+  vs Humidity    : -0.021 (Weak Negative)
+
+LOUDNESS:
+  vs Temperature : -0.036 (Weak Negative)
+  vs Humidity    : +0.207 (Weak Positive)*
+                      (Statistically significant, p=0.0389)
+
+----------------------------------------------------------------------
+Audio Features Summary:
+----------------------------------------------------------------------
+Energy         : min=0.347, max=1.000, avg=0.695, std=0.180
+Tempo          : min=86.000, max=161.800, avg=111.026, std=14.298
+Valence        : min=0.297, max=1.000, avg=0.685, std=0.187
+Danceability   : min=0.367, max=0.988, avg=0.629, std=0.152
+Acousticness   : min=0.128, max=0.600, avg=0.402, std=0.120
+Loudness       : min=-12.900, max=-2.100, avg=-9.136, std=2.212
+
+----------------------------------------------------------------------
+KEY FINDINGS:
+----------------------------------------------------------------------
+1. Energy increases with temperature (significant) (r=+1.000)
+2. Valence decreases with humidity (significant) (r=-1.000)
+3. Valence increases with temperature (significant) (r=+0.486)
+
+* Correlations marked with * are statistically significant (p < 0.05)
+* Correlation values range from -1 to +1
+* Current weather: Clouds, Temp: 24.49°C, Humidity: 95.3%
+
+======================================================================
+NEXT SONG RECOMMENDATION
+======================================================================
+
+Current Conditions: Clouds | 24.49°C
+Mood: Calm (Peaceful/Relaxed)
+
+🎵 Famous
+   Artist: Sidhu Moose Wala
+   Popularity: 60 - High | Match Score: 19.9
+   Why: Perfect match for Calm (Peaceful/Relaxed) mood in Clouds weather
+
+======================================================================
+SONG FEATURE COMPARISON
+======================================================================
+Current Song vs Next Recommended Song
+
+CURRENT: Famous - Sidhu Moose Wala
+NEXT   : Powerful (feat. Ellie Goulding & Tarrus Riley) - Major Lazer
+
+Audio Features (How the song feels and sounds):
+----------------------------------------------------------------------
+Note: 'Change' shows the difference between Current and Next song
+      (+) means increase, (-) means decrease
+----------------------------------------------------------------------
+
+Energy (Intensity & Activity):
+  Current Song:  70.8%  →  Next Song:  71.6%
+  Difference ↑: +0.8% (Similar)
+
+Tempo (Speed (BPM)):
+  Current Song:   94.8 BPM  →  Next Song:  112.3 BPM
+  Difference ↑: +17.5 BPM (Faster)
+
+Valence (Happiness/Positivity):
+  Current Song:  77.5%  →  Next Song:  53.0%
+  Difference ↓: -24.5% (Sadder)
+
+Danceability (Rhythm & Beat):
+  Current Song:  64.4%  →  Next Song:  78.0%
+  Difference ↑: +13.6% (More Danceable)
+
+Acousticness (Acoustic vs Electric):
+  Current Song:  48.5%  →  Next Song:  52.3%
+  Difference ↑: +3.8% (Similar)
+
+Loudness (Volume (dB)):
+  Current Song:   -6.4 dB   →  Next Song:   -6.6 dB
+  Difference ↓: -0.2 dB (Quieter)
+
+----------------------------------------------------------------------
+Weather Parameters:
+----------------------------------------------------------------------
+Temperature:
+  Current Song:  24.73°C  →  Next Song:  24.76°C
+  Difference ↑: +0.03°C
+
+Humidity:
+  Current Song:   92.2%   →  Next Song:   94.7%
+  Difference ↑: +2.5%
+
+----------------------------------------------------------------------
+How These Changes Follow The Correlation Patterns:
+----------------------------------------------------------------------
+
+1. ENERGY vs TEMPERATURE (Correlation: +1.000)
+   Pattern: When energy goes up, temperature goes up
+   
+   Energy     : 70.8% → 71.6% (+0.8%)
+   Temperature: 24.73°C → 24.76°C (+0.03°C)
+   ✓ Both increased - matches positive correlation
+
+2. VALENCE (Happiness) vs HUMIDITY (Correlation: -1.000)
+   Pattern: When happiness goes up, humidity goes down
+   
+   Happiness  : 77.5% → 53.0% (-24.5%)
+   Humidity   : 92.2% → 94.7% (+2.5%)
+   ✓ Happiness down, Humidity up - matches negative correlation
+
+======================================================================
+UPCOMING SONG RECOMMENDATIONS
+======================================================================
+
+Based on Clouds weather and Calm (Peaceful/Relaxed) mood:
+
+1. Powerful (feat. Ellie Goulding & Tarrus Riley)
+   Artist: Major Lazer
+   Popularity: 59 - Medium | Match Score: 19.9
+
+2. Case
+   Artist: Diljit Dosanjh
+   Popularity: 61 - High | Match Score: 19.8
+
+3. POWERLESS
+   Artist: Linkin Park
+   Popularity: 59 - Medium | Match Score: 19.8
+
+4. Soch (feat. Karan Aujla)
+   Artist: Intense
+   Popularity: 58 - Medium | Match Score: 19.8
+
+5. Gunda
+   Artist: Diljit Dosanjh
+   Popularity: 62 - High | Match Score: 19.8
+
+6. Sahiba
+   Artist: Intense
+   Popularity: 57 - Medium | Match Score: 19.8
+
+7. Sensation
+   Artist: Zehr Vibe
+   Popularity: 57 - Medium | Match Score: 19.7
+
+8. Unstoppable
+   Artist: Sia
+   Popularity: 63 - High | Match Score: 19.7
+
+9. Toxic
+   Artist: AP Dhillon
+   Popularity: 58 - Medium | Match Score: 19.7
+
